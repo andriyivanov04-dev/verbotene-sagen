@@ -1,0 +1,8 @@
+# Werkstatt für verbotene.sagen
+Look: Schattentheater auf Pergament. Menschen sind schwarze Schattenfiguren, das Unheimliche ist ausgeschnittenes Licht.
+1. `bash kit/setup.sh` richtet `~/v` ein.
+2. `tts.py`: Sätze je Szene ändern (Liste S), ausführen. Ergebnis: voice.wav, t.json (Zeiten).
+3. `r.py`: Szenen neu zeichnen. `python3 r.py s 1.5 20 40` zeigt Testbilder in s.jpg. `python3 r.py r 0 2` und `r 1 2` rendern beide Hälften.
+4. `a.py`: Geräusche passend zur Geschichte. Ergebnis: mix.wav.
+5. Zusammenfügen: `printf "file p0.mp4\nfile p1.mp4\n" > l.txt; ffmpeg -y -f concat -i l.txt -i mix.wav -map 0:v -map 1:a -c:v copy -af loudnorm=I=-15:TP=-1.5 -ar 44100 -c:a aac -b:a 160k -shortest -movflags +faststart fertig.mp4`
+Die Dateien r.py, a.py und tts.py sind die komplette Folge 1 (Mittagsfrau) als Vorlage.
