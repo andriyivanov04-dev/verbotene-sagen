@@ -12,3 +12,13 @@ Folge 2 (Wassermann): `tts2.py`, `r2.py`, `a2.py`, danach `bash bau.sh`. `r2.py`
 Folge 3 (Schlangenkönig): `tts3.py`, `r3.py`, `a3.py`, danach `bash bau3.sh` (aus kit/ nach ~/v kopieren, setup.sh kopiert nur *.py). `a3.py` holt den Anfang aus `a2.py`. Neue Bausteine in `r3.py`: Schlangen, Krone, Pferd mit Galopp und Sprung, Reiter, Mauer, Schloss, Saal, Schnee.
 
 Folge 4 (Wilde Jagd): `tts4.py`, `r4.py`, `a4.py`, danach `bash bau4.sh` (aus kit/ nach ~/v kopieren). `r4.py` holt Bausteine aus `r3.py`. Neu: Lichtfiguren als Sprites (Reiter mit Geweih und Horn, Speerreiter, leeres Pferd, Reiterin, Hunde), Schattenspiel auf dem Laken, Wäscheleine, Hemd, Marthe, Hofhund, Schneedächer, Jahreszeiten. `a4.py` hält jeden Satz mindestens 10 dB über den Geräuschen und druckt die Abstände aus.
+
+# Serie "Frau Mittag" (ab 01.01.2027)
+In ~/v: `python3 e01.py tts` (Stimmen, wählt je Satz den verständlichsten von 6 Versuchen) → `python3 e01.py s 1 5 9` (Testbilder in s.jpg) → `bash folge.sh 01` (Ton, Rendern, fertig.mp4) → `asr.py` prüft den fertigen Ton (16-kHz-WAV).
+Neue Folge: e01.py nach eNN.py und ae01.py nach aeNN.py kopieren, ZEILEN und szene() neu schreiben.
+`mittag.py`: sprich(), jonas(), frau(..., schild=True zeigt Namensschild), laptop(), uhr(), fenster(), pflanze(), pov(), untertitel(), laut() (Mundbewegung).
+Regeln:
+- POV-Satz groß ab der ersten Sekunde. Untertitel: Jonas creme, Frau Mittag türkis.
+- Menschliche Figuren bekommen ein Papiergesicht in Hautton. NIE tiefschwarze Gesichter mit weißen Augen und hellem Mund (erinnert an rassistische Karikaturen). Reine Silhouetten ohne Gesicht sind ok.
+- Aussprache: 'Anzeige|Aussprache' in ZEILEN, z. B. Excel wird als Eksel gesprochen.
+- Stimmen: Thorsten und Kerstin sind CC0. Nicht verwenden: dii, miro (nur nicht kommerziell).

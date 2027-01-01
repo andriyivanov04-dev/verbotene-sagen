@@ -5,3 +5,4 @@
 | 2 | 2026-12-29 | Der Wassermann | videos/002-wassermann.mp4 | über Windsor gepostet |
 | 3 | 2026-12-30 | Der Schlangenkönig | videos/003-schlangenkoenig.mp4 | über Windsor gepostet |
 | 4 | 2026-12-31 | Die Wilde Jagd | videos/004-wilde-jagd.mp4 | über Windsor gepostet |
+| 5 | 2027-01-01 | Frau Mittag, Teil 1 | videos/005-frau-mittag-1.mp4 | als Datei geschickt, Andriy lädt selbst hoch |

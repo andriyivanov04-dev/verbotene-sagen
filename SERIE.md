@@ -1,0 +1,18 @@
+# Frau Mittag
+Die Mittagsfrau aus der Lausitzer Sage holte Leute, die zwischen zwölf und eins auf dem Feld arbeiteten. Retten konnte sich, wer ihr eine Stunde lang etwas vom Flachs erzählte. Heute macht sie Büro.
+
+**Frau Mittag**: uralt, trocken, höflich, nie laut. Weiße Haube, Sichel, Nachthimmel statt Gesicht. Versteht moderne Dinge wörtlich. Findet Büro schlimmer als Feld.
+**Jonas**: Mitte 30, rote Brille, rote Krawatte, macht nie Pause, kann nur Excel.
+**Der Chef** (ab Teil 3): ruft immer in der Pause an. Ab Teil 5 zu sehen.
+
+| Teil | Status | POV | Inhalt | Cliffhanger |
+|---|---|---|---|---|
+| 1 | fertig, 01.01. | Du machst keine Mittagspause. | Um zwölf steht sie neben Jonas. Er soll vom Flachs erzählen, kann nur Excel. | Noch 59 Minuten. |
+| 2 | geplant | Du musst eine Stunde über Excel reden. | Jonas redet um sein Leben. Nach drei Minuten schläft sie ein. Das ist noch keinem gelungen. | Sein Telefon klingelt. Sie wacht auf. |
+| 3 | geplant | Der Chef ruft in der Pause an. | Frau Mittag geht ran. | "Er möchte wissen, ob ich am Montag anfangen kann." |
+| 4 | geplant | Deine neue Kollegin ist tausend Jahre alt. | Bewerbungsgespräch: Stärken, Schwächen, Lücke im Lebenslauf (300 Jahre). | Sie bekommt ein Namensschild. |
+| 5 | geplant | Jemand legt ein Meeting auf 12 Uhr. | Der Chef lernt Frau Mittag kennen. | Sein Stuhl ist leer. |
+| 6 | geplant | Jemand hat dein Essen aus dem Kühlschrank geklaut. | Frau Mittag ermittelt. Im Kühlschrank brennt Licht, darin sitzen Lutki (kleine Leute aus der Lausitzer Sage). | "Die wohnen schon länger hier als ihr." |
+| 7 | geplant | Deine Wohnung ist feucht. Du kennst den Vermieter nicht. | Der Wassermann. Frau Mittag kennt ihn von früher. | Alte Rechnung offen. |
+
+Plan darf sich ändern: Was Leute schauen und kommentieren, entscheidet.
