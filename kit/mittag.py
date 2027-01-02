@@ -122,8 +122,13 @@ if len(sys.argv)>1 and sys.argv[1]!='tts':
         r=R0(6)
         for k in range(16):
             an,rr=r.uniform(0,6.28),r.random()**.5;c.arc(math.cos(an)*rr*.038*h,-.006*h+math.sin(an)*rr*.058*h,.0011*h*r.uniform(.7,1.7),0,7);c.set_source_rgba(1,1,.9,.45+.4*math.sin(t*2+k));c.fill()
-        bl=1 if (t%4.3)<.13 else min(.8,lid+.22*mund)
-        for q in(-1,1): auge(c,q*.0195*h,-.004*h,.0145*h,bx,by,bl,(1,.97,.80),(.06,.17,.36))
+        bl=1 if (t%4.3)<.13 else (0 if isinstance(lid,tuple) else min(.8,lid+.22*mund))
+        for q in(-1,1):
+            # lid darf (links, rechts) sein; ab .95 schläft das Auge: heller Lidstrich
+            l=lid[(q+1)//2] if isinstance(lid,tuple) else None
+            bq=bl if l is None and lid<.95 else (lid if l is None else l)
+            auge(c,q*.0195*h,-.004*h,.0145*h,bx,by,min(1,bq),(1,.97,.80),(.06,.17,.36))
+            if bq>=.95: c.set_source_rgb(1,.97,.80);c.set_line_width(.0035*h);c.new_path();c.arc(q*.0195*h,-.010*h,.0135*h,.35,2.79);c.stroke()
         if schild:
             c.translate(.052*h,.195*h);c.rotate(.05);c.set_source_rgb(.72,.24,.14);c.rectangle(-.045*h,-.016*h,.09*h,.034*h);c.fill();c.select_font_face('Grenze',C.FONT_SLANT_NORMAL,C.FONT_WEIGHT_BOLD);c.set_font_size(.022*h);c.set_source_rgb(*CREAM);e=c.text_extents('Fr. Mittag');c.move_to(-e[2]/2,.007*h);c.show_text('Fr. Mittag')
         c.restore()

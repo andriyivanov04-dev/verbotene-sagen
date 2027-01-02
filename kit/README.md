@@ -22,3 +22,6 @@ Regeln:
 - Menschliche Figuren bekommen ein Papiergesicht in Hautton. NIE tiefschwarze Gesichter mit weißen Augen und hellem Mund (erinnert an rassistische Karikaturen). Reine Silhouetten ohne Gesicht sind ok.
 - Aussprache: 'Anzeige|Aussprache' in ZEILEN, z. B. Excel wird als Eksel gesprochen.
 - Stimmen: Thorsten und Kerstin sind CC0. Nicht verwenden: dii, miro (nur nicht kommerziell).
+
+Teil 2: `e02.py`, `ae02.py`, `bash folge.sh 02`. Neue Bausteine in e02.py: tabelle(), sieben() (Zahl mit Augen), leinwand() (Beamer), stab(), kraehe(), zzz(), brotszene() (Brotdose, Hand, Telefon). In ae02.py: tor(), kraeh(), atem() (Schnarchen), handy().
+`frau(..., lid=1.)` schläft, `lid=(links, rechts)` steuert die Augen einzeln. Geräusche nie auf das erste Wort eines Satzes legen.
